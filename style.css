@@ -1,0 +1,33 @@
+ body {
+    font-family: Arial, sans-serif;
+    padding: 24px;
+    background: #f7f7f7;
+    color: #222;
+ }
+
+ h1 {
+    margin-bottom: 12px;
+ }
+
+ ol.playlist {
+    background: #fff;
+    padding: 16px 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, .06);
+ }
+
+ ol.playlist li {
+    margin: 10px 0;
+    line-height: 1.4;
+ }
+
+ .author {
+    font-weight: 700;
+    display: block;
+    color: #111;
+ }
+
+ .song {
+    color: #555;
+    font-style: italic;
+ }
